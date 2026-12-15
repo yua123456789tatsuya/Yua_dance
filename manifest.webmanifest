@@ -1,0 +1,17 @@
+{
+  "name": "Yua Dance !!",
+  "short_name": "Yua Dance",
+  "description": "先生の動画と並べて骨格で比べるダンス練習アプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fff5f9",
+  "theme_color": "#e23d8a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
